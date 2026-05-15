@@ -1,0 +1,18 @@
+<resources>
+
+    <string name="app_name">Namma Kelsa</string>
+
+    <string name="book_appointment">Book Appointment</string>
+    <string name="customer_bookings">Customer Bookings</string>
+    <string name="complete_work">Complete Work</string>
+    <string name="work_completed">Work Completed</string>
+
+    <string name="work_done_message">
+        Your booked worker has marked the work as done.
+    </string>
+
+    <string name="no_bookings">No bookings found</string>
+    <string name="customer_name">Customer Name</string>
+    <string name="customer_phone">Customer Phone</string>
+
+</resources>

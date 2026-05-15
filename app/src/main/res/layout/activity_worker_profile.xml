@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/pink_gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TITLE -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Worker Profile"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/playpen_sans_regular"
+            android:layout_marginBottom="18dp" />
+
+        <!-- PROFILE CARD -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="22dp"
+            android:orientation="vertical"
+            android:background="@drawable/glass_card_bg"
+            android:elevation="6dp">
+
+            <!-- FULL NAME -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Full Name"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="8dp"
+                android:hint="👤 Enter full name"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:background="@drawable/input_box_bg"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- PHONE NUMBER -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phone Number"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/etPhone"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="8dp"
+                android:hint="📞 Enter phone number"
+                android:inputType="phone"
+                android:maxLength="10"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:background="@drawable/input_box_bg"
+                android:fontFamily="@font/playpen_sans_regular" />
+            <!-- LOCATION -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/etLocation"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="8dp"
+                android:hint="📍 Enter location"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:background="@drawable/input_box_bg"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- DAILY RATE -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daily Rate"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/etPrice"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="8dp"
+                android:hint="₹ Enter daily rate"
+                android:inputType="number"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:background="@drawable/input_box_bg"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- SKILL -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Your Skill"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <Spinner
+                android:id="@+id/spinnerSkill"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/input_box_bg"
+                android:padding="12dp" />
+
+            <!-- AVAILABLE -->
+
+            <CheckBox
+                android:id="@+id/checkAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available Today"
+                android:textColor="#000000"
+                android:textSize="17sp"
+                android:checked="true"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- SAVE BUTTON -->
+
+            <Button
+                android:id="@+id/btnSaveProfile"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:layout_marginTop="22dp"
+                android:text="Save Profile"
+                android:textAllCaps="false"
+                android:textColor="#000000"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_gradient"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

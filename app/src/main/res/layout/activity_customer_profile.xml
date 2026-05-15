@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Top Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:background="#FFFFFF"
+            android:elevation="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_gravity="start"
+                android:src="@drawable/logo"
+                android:scaleType="fitCenter" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="14dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtProfileHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Customer Profile"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:fontFamily="@font/playpen_sans_regular" />
+
+                <TextView
+                    android:id="@+id/txtProfileSubHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Add or update your details"
+                    android:textSize="13sp"
+                    android:textColor="#666666"
+                    android:fontFamily="@font/playpen_sans_regular" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Main Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="22dp"
+            android:padding="22dp"
+            android:orientation="vertical"
+            android:background="@drawable/card_white"
+            android:elevation="7dp">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/txtFormTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Complete Your Profile"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:layout_gravity="center_horizontal"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your details help workers contact you easily."
+                android:textSize="14sp"
+                android:textColor="#555555"
+                android:gravity="center"
+                android:layout_marginTop="6dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Full Name"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/edtName"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="8dp"
+                android:hint="Enter your name"
+                android:padding="15dp"
+                android:singleLine="true"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:background="@drawable/input_white_round"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- Phone -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phone Number"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/edtPhone"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="8dp"
+                android:hint="Enter phone number"
+                android:inputType="phone"
+                android:maxLength="10"
+                android:padding="15dp"
+                android:singleLine="true"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:background="@drawable/input_white_round"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- Address -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Address"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <EditText
+                android:id="@+id/edtAddress"
+                android:layout_width="match_parent"
+                android:layout_height="105dp"
+                android:layout_marginTop="8dp"
+                android:hint="Enter your address"
+                android:gravity="top"
+                android:padding="15dp"
+                android:textColor="#000000"
+                android:textColorHint="#888888"
+                android:background="@drawable/input_white_round"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+            <!-- Save / Update Button -->
+            <Button
+                android:id="@+id/btnSaveProfile"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="30dp"
+                android:text="Save Profile"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="#000000"
+                android:background="@drawable/button_gradient"
+                android:fontFamily="@font/playpen_sans_regular" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

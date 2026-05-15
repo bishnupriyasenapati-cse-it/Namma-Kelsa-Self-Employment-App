@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient"
+    android:padding="18dp">
+
+    <!-- Header Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_white"
+        android:elevation="8dp"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find Skilled Workers"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+
+
+
+    </LinearLayout>
+
+    <!-- Search Section -->
+    <EditText
+        android:id="@+id/searchWorkerEditText"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/card_white"
+        android:hint="Search by skill, name or location"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:textColor="#000000"
+        android:textColorHint="#777777"
+        android:textSize="15sp"
+        android:singleLine="true"
+        android:inputType="text" />
+
+    <!-- Worker List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/workersRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="18dp"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp" />
+
+</LinearLayout>
